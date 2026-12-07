@@ -1232,6 +1232,87 @@ body::after {
 }
 
 
+/* =========================================================
+   ELCORPS — INTERNAL AUDIT
+========================================================= */
+
+.audit-scope-card {
+    width: 100%;
+    min-height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px;
+
+    text-align: center;
+
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 15px;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(151, 130, 210, 0.13),
+            transparent 65%
+        ),
+        rgba(255,255,255,0.025);
+}
+
+.audit-scope-label {
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    color: rgba(255,255,255,0.4);
+}
+
+.audit-scope-card h3 {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(65px, 8vw, 100px);
+    font-weight: 600;
+    letter-spacing: -5px;
+
+    color: #eeeeec;
+
+    margin: 25px 0 5px;
+}
+
+.audit-scope-card p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.6);
+}
+
+.audit-scope-line {
+    width: 45px;
+    height: 1px;
+
+    background: rgba(255,255,255,0.25);
+
+    margin: 28px 0 20px;
+}
+
+.audit-scope-caption {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.35);
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .audit-scope-card {
+        min-height: 230px;
+        padding: 25px;
+    }
+
+    .audit-scope-card h3 {
+        font-size: 70px;
+    }
+
+}
+
 /* CATEGORY */
 
 .experience-category {
