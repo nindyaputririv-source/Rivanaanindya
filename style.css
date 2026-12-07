@@ -3053,3 +3053,442 @@ footer {
     }
 
 }
+/* =========================================
+   CREATIVE & CONTENT SECTION
+========================================= */
+
+.content-section {
+    position: relative;
+    overflow: hidden;
+    padding: 120px 8%;
+    background:
+        radial-gradient(circle at 85% 15%, rgba(104, 91, 180, 0.10), transparent 30%),
+        radial-gradient(circle at 5% 85%, rgba(77, 103, 160, 0.08), transparent 28%),
+        #101116;
+    color: #f5f4ef;
+}
+
+/* SECTION HEADING */
+
+.content-heading {
+    max-width: 720px;
+    margin-bottom: 42px;
+}
+
+.content-heading .section-label {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #aaa3d6;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+.content-heading h2 {
+    margin: 0 0 20px;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.12;
+    font-weight: 500;
+    letter-spacing: -2px;
+    color: #f5f4ef;
+}
+
+.content-heading p {
+    max-width: 600px;
+    margin: 0;
+    color: #a5a5b0;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* PROCESS / SKILLS */
+
+.content-process {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 48px;
+}
+
+.content-process span {
+    padding: 10px 15px;
+    border: 1px solid rgba(220, 218, 240, 0.13);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.025);
+    color: #c7c4d7;
+    font-size: 11px;
+    letter-spacing: 0.3px;
+    transition: 0.3s ease;
+}
+
+.content-process span:hover {
+    border-color: rgba(170, 163, 214, 0.5);
+    background: rgba(170, 163, 214, 0.08);
+    color: #f5f4ef;
+}
+
+/* =========================================
+   MAIN CONTENT LAYOUT
+========================================= */
+
+.content-showcase {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 22px;
+    align-items: start;
+}
+
+/* =========================================
+   ITB FEATURED CARD
+========================================= */
+
+.content-featured {
+    display: flex;
+    flex-direction: column;
+    align-self: start;
+    height: auto;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid rgba(220, 218, 240, 0.12);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.035);
+    color: inherit;
+    text-decoration: none;
+    transition: 0.35s ease;
+}
+
+.content-featured:hover {
+    transform: translateY(-5px);
+    border-color: rgba(170, 163, 214, 0.45);
+    background: rgba(255, 255, 255, 0.055);
+}
+
+/* ITB IMAGE — PORTRAIT 3:4 */
+
+.content-image {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    flex: 0 0 auto;
+    overflow: hidden;
+    background: #1b1c25;
+}
+
+.content-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+.content-featured:hover .content-image img {
+    transform: scale(1.04);
+}
+
+.content-tag {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    background: rgba(16, 17, 22, 0.75);
+    color: #f5f4ef;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    backdrop-filter: blur(10px);
+}
+
+/* ITB INFORMATION — BELOW IMAGE */
+
+.content-info {
+    display: block;
+    width: 100%;
+    height: auto;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    padding: 28px;
+}
+
+/* =========================================
+   SHARED TEXT STYLING
+========================================= */
+
+.content-category {
+    display: block;
+    margin-bottom: 11px;
+    color: #aaa3d6;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.content-info h3,
+.content-item-info h3 {
+    margin: 0 0 12px;
+    color: #f5f4ef;
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+}
+
+.content-info p,
+.content-item-info p {
+    margin: 0;
+    color: #a5a5b0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* METRICS */
+
+.content-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px 18px;
+    margin-top: 22px;
+}
+
+.content-stats span {
+    color: #c7c4d7;
+    font-size: 10px;
+    letter-spacing: 0.3px;
+}
+
+/* VIEW CONTENT LINK */
+
+.content-link {
+    display: inline-block;
+    margin-top: 22px;
+    color: #c0b9ed;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.content-clickable:hover .content-link {
+    color: #ffffff;
+}
+
+/* =========================================
+   TIKTOK CONTENT LIST
+========================================= */
+
+.content-list {
+    display: grid;
+    grid-template-rows: repeat(2, auto);
+    gap: 18px;
+    min-width: 0;
+}
+
+/* TIKTOK CARD */
+
+.content-item {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid rgba(220, 218, 240, 0.12);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.035);
+    color: inherit;
+    text-decoration: none;
+    transition: 0.35s ease;
+}
+
+.content-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(170, 163, 214, 0.45);
+    background: rgba(255, 255, 255, 0.055);
+}
+
+/* TIKTOK IMAGE — LANDSCAPE 16:9 */
+
+.content-item-image {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #1b1c25;
+}
+
+.content-item-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.content-item:hover .content-item-image img {
+    transform: scale(1.04);
+}
+
+/* TIKTOK INFORMATION */
+
+.content-item-info {
+    min-width: 0;
+}
+
+.content-item-info .content-category {
+    margin-bottom: 8px;
+    font-size: 9px;
+}
+
+.content-item-info h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.content-item-info p {
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.content-item-info .content-stats {
+    gap: 7px 12px;
+    margin-top: 13px;
+}
+
+.content-item-info .content-stats span {
+    font-size: 9px;
+}
+
+.content-item-info .content-link {
+    margin-top: 14px;
+    font-size: 10px;
+}
+
+/* =========================================
+   FOOTER LINK
+========================================= */
+
+.content-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+.content-footer a {
+    display: inline-block;
+    padding-bottom: 7px;
+    border-bottom: 1px solid rgba(192, 185, 237, 0.45);
+    color: #c0b9ed;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.content-footer a:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+/* =========================================
+   TABLET — MAX 1000PX
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .content-section {
+        padding: 100px 6%;
+    }
+
+    .content-showcase {
+        grid-template-columns: 1fr;
+    }
+
+    .content-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+    }
+}
+
+/* =========================================
+   MOBILE — MAX 700PX
+========================================= */
+
+@media (max-width: 700px) {
+
+    .content-section {
+        padding: 85px 6%;
+    }
+
+    .content-heading {
+        margin-bottom: 30px;
+    }
+
+    .content-heading h2 {
+        font-size: 38px;
+        letter-spacing: -1.5px;
+    }
+
+    .content-heading p {
+        font-size: 13px;
+    }
+
+    .content-process {
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .content-process span {
+        padding: 9px 12px;
+        font-size: 10px;
+    }
+
+    .content-info {
+        padding: 22px;
+    }
+
+    .content-info h3 {
+        font-size: 21px;
+    }
+
+    .content-list {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .content-item-image {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+    }
+
+    .content-footer {
+        margin-top: 32px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE — MAX 420PX
+========================================= */
+
+@media (max-width: 420px) {
+
+    .content-section {
+        padding: 75px 5%;
+    }
+
+    .content-heading h2 {
+        font-size: 33px;
+    }
+
+    .content-info {
+        padding: 20px;
+    }
+}
+
+
